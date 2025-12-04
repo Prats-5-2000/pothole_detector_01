@@ -1,0 +1,24 @@
+{
+  "total_rgb_videos": 619,
+  "total_mask_videos": 619,
+  "structure": {
+    "train": {
+      "rgb_count": 372,
+      "mask_count": 372,
+      "rgb_path": "datasets/Video_dataset/train/rgb",
+      "mask_path": "datasets/Video_dataset/train/mask"
+    },
+    "val": {
+      "rgb_count": 124,
+      "mask_count": 124,
+      "rgb_path": "datasets/Video_dataset/val/rgb",
+      "mask_path": "datasets/Video_dataset/val/mask"
+    },
+    "test": {
+      "rgb_count": 123,
+      "mask_count": 123,
+      "rgb_path": "datasets/Video_dataset/test/rgb",
+      "mask_path": "datasets/Video_dataset/test/mask"
+    }
+  }
+}

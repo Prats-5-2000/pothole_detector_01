@@ -1,0 +1,8 @@
+Status: GOOD
+Total frames: 570
+Total detections: 14
+Unique potholes: 1
+Avg detections/frame: 0.0246
+Unique improvement: 100.0%
+Detection improvement: 100.0%
+Should continue: True

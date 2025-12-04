@@ -1,0 +1,9 @@
+path: /Users/soumyajaiswal/Desktop/Prathamesh Patil/Pothole Detector/datasets/finetune/iter_1
+train: images
+val: images
+test: images
+
+names:
+  0: pothole
+
+nc: 1

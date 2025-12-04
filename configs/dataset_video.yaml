@@ -1,0 +1,7 @@
+names:
+- pothole
+nc: 1
+path: /Users/soumyajaiswal/Desktop/Prathamesh Patil/Pothole Detector/datasets/merged_video
+test: images/test
+train: images/train
+val: images/val

@@ -1,0 +1,5 @@
+Quality: POOR
+Total frames: 190
+Total detections: 7
+Unique potholes: 0
+Avg detections/frame: 0.0368
